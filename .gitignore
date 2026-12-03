@@ -1,0 +1,16 @@
+
+# Compiled executable
+/skyview
+
+# VS Code settings
+.vscode/
+
+# macOS files
+.DS_Store
+
+# Compiled object files
+*.o
+
+# Debug files
+*.dSYM/
+  
